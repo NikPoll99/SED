@@ -1,0 +1,26 @@
+# Local access-code configuration
+/sed_config.h
+
+# Arduino / PlatformIO generated files
+.pio/
+build/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.eep
+*.map
+*.log
+*.tmp
+
+# Local editor files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Documents with personal identifiers
+/Progetto SED.pdf
+/Progetto SED.docx
+/SCHEMA FINITO SED + nomi.png
