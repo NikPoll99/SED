@@ -11,9 +11,9 @@ associato. Il firmware modella il comportamento come una macchina a stati.
 - `PIN.xlsx` — mappa dei GPIO e dei componenti collegati.
 - `sed_config.example.h` — esempio di configurazione locale, senza un codice
   di accesso attivo.
+- [Relazione del progetto (PDF)](docs/Progetto%20SED.pdf).
 
-Relazione, DOCX e schema con i nomi degli autori non sono inclusi nella copia
-pubblica.
+Il DOCX e lo schema con i nomi degli autori non sono inclusi.
 
 ## Requisiti
 
